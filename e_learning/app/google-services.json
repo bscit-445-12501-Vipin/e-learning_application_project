@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "570429948203",
+    "firebase_url": "https://instagram-613ae-default-rtdb.firebaseio.com",
+    "project_id": "instagram-613ae",
+    "storage_bucket": "instagram-613ae.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:570429948203:android:1fbb4d131cfcb21303456e",
+        "android_client_info": {
+          "package_name": "com.r4mika.e_learning"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD32cAYvBEvj4jOAqzMX_vGgwRfXSDHFEw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:570429948203:android:4825b280a670928703456e",
+        "android_client_info": {
+          "package_name": "com.r4mika.instagram"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD32cAYvBEvj4jOAqzMX_vGgwRfXSDHFEw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:570429948203:android:ebc1a7022cb369b303456e",
+        "android_client_info": {
+          "package_name": "com.r4mika.ready4studyadminpannel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD32cAYvBEvj4jOAqzMX_vGgwRfXSDHFEw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
